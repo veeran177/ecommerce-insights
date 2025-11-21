@@ -1,0 +1,9 @@
+order_id,customer_id,order_date,total_amount,status
+O1001,C001,2024-10-01,1598,delivered
+O1002,C002,2024-10-03,299,delivered
+O1003,C001,2024-10-10,2499,delivered
+O1004,C003,2024-10-12,199,delivered
+O1005,C004,2024-10-15,2298,delivered
+O1006,C005,2024-10-16,1298,delivered
+O1007,C002,2024-10-18,399,delivered
+O1008,C001,2024-10-20,199,returned

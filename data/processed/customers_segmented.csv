@@ -1,0 +1,6 @@
+customer_id,recency,frequency,monetary,monetary_log,cluster,segment
+C001,1,3,4296,8.365672383774996,2,Low Value
+C002,3,2,698,6.54965074223381,0,Mid Value
+C003,9,1,199,5.298317366548036,3,At Risk
+C004,6,1,2298,7.740229524763182,1,High Value
+C005,5,1,1298,7.1693500166706,1,High Value
